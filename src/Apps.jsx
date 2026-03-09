@@ -16,34 +16,36 @@ export const Apps = () => {
             description: "Track work hours, productivity, and time spent on tasks with detailed reports.",
             image: "https://images.pexels.com/photos/3861969/pexels-photo-3861969.jpeg",
             link: "/techclubtracker"
-        },
-        {
+        },{
             id: 2,
             name: "Point of Sale",
             description: "Manage sales, inventory, and transactions for your business in one place.",
             image: "https://images.unsplash.com/photo-1607082350899-7e105aa886ae",
             link: "/pos"
-        },
-        {
+        },{
             id: 3,
             name: "Payroll",
             description: "Handle employee salaries, payments, tax deductions, and payroll reports easily.",
             image: "https://images.unsplash.com/photo-1554224155-6726b3ff858f",
             link: "/gdbuild"
-        },
-        {
+        },{
             id: 4,
             name: "Susu",
             description: "Manage group savings, contributions, and payouts with a modern digital savings system.",
             image: "https://images.unsplash.com/photo-1579621970795-87facc2f976d",
             link: "/susu"
-        },
-        {
+        },{
             id: 5,
             name: "Tech Club",
             description: "Community platform for developers and tech enthusiasts to collaborate and grow.",
             image: "https://images.unsplash.com/photo-1519389950473-47ba0277781c",
             link: "/techclub"
+        },{
+            id: 5,
+            name: "Restaurant",
+            description: "Community platform for developers and tech enthusiasts to collaborate and grow.",
+            image: "https://images.pexels.com/photos/70497/pexels-photo-70497.jpeg",
+            link: "/restaurant"
         }
     ];
 
